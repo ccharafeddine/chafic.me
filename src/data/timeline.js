@@ -26,7 +26,7 @@ export const timeline = [
    summary:'After a mining conference in Round Rock and a tour of Riot\'s Rockdale facility.',
    more:['104 TH/s. I weigh Texas power cost against output and uptime to decide when running pays.'] },
  { date:'2023 – Present', cat:'Experience', title:'Financial Accounts Manager, family medical practice',
-   summary:'Manage several financial accounts and recommend strategies for them. Houston.' },
+   summary:'Manage financial accounts and recommend strategies for them. Houston.' },
  { date:'Aug 2024 – May 2026', cat:'Education', title:'University of St. Thomas · MS Finance',
    summary:'Cameron School of Business, Houston. GPA 3.8/4.0.',
    more:['Coursework: Mergers & Acquisitions; Financial Modeling; Investments & Portfolio Management; Derivatives & Risk Management; Futures, Swaps & Options; International Finance.','My capstone became the Portfolio Analyzer.'] },
