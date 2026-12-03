@@ -9,7 +9,7 @@ const REPORTS = ['cube-solver','chess-solver','sudoku-solver','card-solver','wor
 const report = REPORTS.includes(p.slug) ? `/reports/${p.slug}.pdf` : null;
 const imgs = p.shots.filter(s=>!s.endsWith('.svg'));
 ---
-<Base title={`${p.name} · Chafic Charafeddine`}>
+<Base title={`${p.name} · Chafic Charafeddine`} description={p.desc}>
 <section class={`max-w-5xl mx-auto px-6 ${p.flagship?"pt-6 pb-16":"py-16"}`}>
 <a data-back href={p.category==="hobby"?"/#side-projects":"/#projects"} class="text-sm text-gray-400 hover:text-accent">← All projects</a>
 <p class={`text-accent text-sm ${p.flagship?"mt-3":"mt-6"}`}>{p.tag}</p>{p.icon && <img src={`/shots/${p.repo}/${p.icon}`} alt={`${p.name} icon`} class="w-12 h-12 mt-2"/>}<h1 class={`${p.flagship?"text-3xl sm:text-4xl":"text-4xl"} font-bold mt-1`} style={`view-transition-name: title-${p.slug}`}>{p.name}</h1>

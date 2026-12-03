@@ -20,7 +20,7 @@ const sections = await Promise.all(parts.map(async (s) => {
   return { id: slugify(title), title, nav: NAV[title] ?? title, html };
 }));
 ---
-<Base title="SPX Income Trader post-mortem · Chafic Charafeddine">
+<Base title="SPX Income Trader post-mortem · Chafic Charafeddine" description="Post-mortem of an automated 0-DTE S&P 500 credit-spread strategy I live-tested for seven weeks and then paused.">
 <article class="max-w-6xl mx-auto px-6 py-16">
 <a data-back href="/#projects" class="text-sm text-gray-400 hover:text-accent">← All projects</a>
 <header class="mt-6 max-w-3xl">
