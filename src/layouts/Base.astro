@@ -12,6 +12,25 @@ const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
 const canonical = new URL(path === '/' ? '/' : path, site).href;
 const ogImage = new URL('/og-card.png', site).href;
 const ogAlt = 'Chafic Charafeddine — Finance & trading analytics';
+
+const personJsonLd = path === '/' ? JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Chafic Charafeddine',
+  url: 'https://chafic.me',
+  image: 'https://chafic.me/og-card.png',
+  description: 'Finance & trading analytics: M&A case studies, markets research and Python tools.',
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'University of St. Thomas', description: 'MS Finance' },
+    { '@type': 'CollegeOrUniversity', name: 'Texas A&M University', description: 'BS Economics' },
+  ],
+  address: { '@type': 'PostalAddress', addressLocality: 'Houston, TX' },
+  sameAs: [
+    'https://github.com/ccharafeddine',
+    'https://www.linkedin.com/in/ccharafeddine',
+  ],
+  email: 'ccharafeddine@protonmail.com',
+}) : null;
 ---
 <html lang="en"><head>
 <meta charset="utf-8"/>
@@ -38,6 +57,7 @@ const ogAlt = 'Chafic Charafeddine — Finance & trading analytics';
 <meta name="twitter:description" content={description}/>
 <meta name="twitter:image" content={ogImage}/>
 <meta name="twitter:image:alt" content={ogAlt}/>
+{personJsonLd && <script type="application/ld+json" is:inline set:html={personJsonLd}></script>}
 <ClientRouter/>
 </head>
 <body class="font-sans antialiased">
