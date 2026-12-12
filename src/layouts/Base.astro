@@ -5,7 +5,7 @@ import { ClientRouter } from 'astro:transitions';
 const DEFAULT_TITLE = 'Chafic Charafeddine · Finance, markets & analytics';
 const DEFAULT_DESCRIPTION = 'Chafic Charafeddine: MS Finance and Level I Candidate in the CFA Program. M&A case studies, trading and markets analytics, and Python tools for portfolio, derivatives and risk work. Interactive CV.';
 
-const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION } = Astro.props;
+const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION, noindex = false } = Astro.props;
 
 const site = Astro.site ?? new URL('https://chafic.me');
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
@@ -37,7 +37,7 @@ const personJsonLd = path === '/' ? JSON.stringify({
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>{title}</title>
 <meta name="description" content={description}/>
-<link rel="canonical" href={canonical}/>
+{noindex ? <meta name="robots" content="noindex"/> : <link rel="canonical" href={canonical}/>}
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"/>
@@ -47,7 +47,7 @@ const personJsonLd = path === '/' ? JSON.stringify({
 <meta property="og:site_name" content="Chafic Charafeddine"/>
 <meta property="og:title" content={title}/>
 <meta property="og:description" content={description}/>
-<meta property="og:url" content={canonical}/>
+{!noindex && <meta property="og:url" content={canonical}/>}
 <meta property="og:image" content={ogImage}/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>

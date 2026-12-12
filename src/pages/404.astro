@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+// Branded 404 page (preview). Served by Workers static assets only if wrangler.jsonc sets assets.not_found_handling = "404-page".
+---
+<Base title="Page not found · Chafic Charafeddine" description="The page you requested could not be found on chafic.me." noindex={true}>
+<section class="max-w-4xl mx-auto px-6 py-16 sm:py-24">
+<p class="eyebrow">Error 404</p>
+<h1 class="text-4xl sm:text-6xl font-bold tracking-tight mt-2">Page not found</h1>
+<p class="text-gray-400 mt-4 max-w-2xl text-lg">This page isn't here. It may have moved, or the address may be mistyped.</p>
+<div class="mt-8 flex flex-wrap gap-3">
+<a href="/" class="px-5 py-3 rounded-full bg-accent text-ink font-semibold hover:opacity-90">Home</a>
+<a href="/#resume" class="px-5 py-3 rounded-full border border-white/20 hover:border-accent">Resume</a>
+<a href="/#projects" class="px-5 py-3 rounded-full border border-white/20 hover:border-accent">Projects</a>
+</div>
+<p class="mt-6 text-sm text-gray-500">Prefer a file? <a href="/resume.pdf" target="_blank" rel="noopener" class="text-accent hover:underline">Open my resume PDF</a>.</p>
+</section>
+</Base>
