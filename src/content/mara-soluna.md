@@ -1,6 +1,6 @@
 # MARA x Soluna: buy the power, not the company
 
-*Independent case study by Chafic Charafeddine (MS Finance, University of St. Thomas, 2026; CFA Level I candidate). It uses public information only. It was not prepared for, reviewed by or affiliated with MARA Holdings, Soluna Holdings or any employer or client, and it is not investment advice. All market data are closing prices on 14-Oct-2026. Financials are from the latest filings (Q2-2026 10-Qs and the FY2025 10-K) plus 8-Ks filed through September 2026. Every figure is listed in `figures.json` with its unit, as-of date and source URL, or is marked as an assumption. Model: `model/MARA_Soluna_v2_model.xlsx`. Deck: `deck/MARA_Soluna_v2_deck.pdf`.*
+*Independent case study by Chafic Charafeddine (MS Finance, University of St. Thomas, 2025; Level I Candidate in the CFA Program). It uses public information only. It was not prepared for, reviewed by or affiliated with MARA Holdings, Soluna Holdings or any employer or client, and it is not investment advice. All market data are closing prices on 14-Oct-2026. Financials are from the latest filings (Q2-2026 10-Qs and the FY2025 10-K) plus 8-Ks filed through September 2026. Every figure is listed in `figures.json` with its unit, as-of date and source URL, or is marked as an assumption. Model: `model/MARA_Soluna_v2_model.xlsx`. Deck: `deck/MARA_Soluna_v2_deck.pdf`.*
 
 ## Recommendation
 

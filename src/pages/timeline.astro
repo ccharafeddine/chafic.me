@@ -17,12 +17,12 @@ const years = [...new Set(timeline.map(e=>e.date.match(/\d{4}/)[0]))];
 <ol id="tl" class="relative ml-3 mt-8"><span class="absolute left-0 top-0 bottom-0 w-px bg-white/10"></span><span id="tl-line" class="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-accent to-accent2 origin-top"></span>
 {timeline.map((e,i)=>{ const y=e.date.match(/\d{4}/)[0]; const first=timeline.findIndex(x=>x.date.match(/\d{4}/)[0]===y)===i; return (
 <li class="tl-item mb-6 ml-6 relative" data-cat={e.cat}>
-{first && <p class="tl-year absolute -left-[4.5rem] top-0 text-xs font-mono text-gray-500 hidden md:block">{y}</p>}
+{first && <p class="tl-year absolute -left-[4.5rem] top-0 text-xs font-mono text-gray-400 hidden md:block">{y}</p>}
 <span class="absolute -left-[31px] top-5 tl-dot w-3.5 h-3.5 rounded-full ring-4 ring-ink" style={`background:${color[e.cat]}`}></span>
 <details class="card group p-4 hover:border-white/20 transition-colors" open={false}>
 <summary class="cursor-pointer list-none flex flex-wrap items-baseline gap-x-3 gap-y-1">
 <span class="text-xs font-mono" style={`color:${color[e.cat]}`}>{e.date}</span>
-<span class="text-[10px] uppercase tracking-wider text-gray-500">{e.cat}</span>
+<span class="text-[10px] uppercase tracking-wider text-gray-400">{e.cat}</span>
 <span class="w-full font-semibold text-white">{e.title}</span>
 <span class="w-full text-sm text-gray-400">{e.summary}</span>
 {(e.more||e.link) && <span class="text-xs text-accent mt-1 group-open:hidden">Details +</span>}
@@ -33,7 +33,7 @@ const years = [...new Set(timeline.map(e=>e.date.match(/\d{4}/)[0]))];
 </div>}
 </details></li>)})}
 </ol>
-<p id="tl-empty" hidden class="text-gray-500 text-sm">No entries in this category yet.</p>
+<p id="tl-empty" hidden class="text-gray-400 text-sm">No entries in this category yet.</p>
 </section>
 <style>
 .tl-chip{font-size:.8rem;padding:.35rem .8rem;border-radius:9999px;border:1px solid rgba(255,255,255,.12);color:#9ca3af;transition:all .2s}

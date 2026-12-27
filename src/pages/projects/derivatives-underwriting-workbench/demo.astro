@@ -9,7 +9,7 @@ const sliders=[
 ---
 <Base title="Counterparty exposure & CVA demo · Chafic Charafeddine" description="A browser demo of Monte Carlo exposure and CVA for a swap-like trade. Illustrative only, synthetic data, not a pricing tool.">
 <section class="max-w-6xl mx-auto px-6 py-14">
-<a href="/projects/derivatives-underwriting-workbench" class="text-sm text-gray-400 hover:text-accent">← Derivatives Underwriting Workbench</a>
+<a href="/projects/derivatives-underwriting-workbench/" class="text-sm text-gray-400 hover:text-accent">← Derivatives Underwriting Workbench</a>
 <h1 class="text-4xl font-bold mt-4">Monte Carlo exposure & CVA</h1>
 <p class="mt-3 text-gray-300 max-w-3xl">A browser version of the workbench's core idea. It simulates the mark-to-market of a swap-like trade, applies a CSA threshold, and computes Expected Exposure (EE), 95% Potential Future Exposure (PFE), and unilateral CVA.</p>
 <p class="mt-3 inline-block text-xs px-3 py-1 rounded-full bg-amber-400/15 text-amber-300">Illustrative only · synthetic data · simplified model, not a pricing tool</p>
@@ -17,7 +17,7 @@ const sliders=[
 <div class="card p-6 space-y-6">
 {sliders.map(([id,l,mn,mx,st,v])=>(<label class="block"><div class="flex justify-between text-sm"><span class="text-gray-300">{l}</span><output id={`${id}-o`} class="text-accent font-mono">{v}</output></div>
 <input id={id} type="range" min={mn} max={mx} step={st} value={v} class="w-full accent-sky-400 mt-2"/></label>))}
-<p class="text-xs text-gray-500">Notional 100 · 2,000 paths · LGD 60% · discount rate 3% · 5-day margin period of risk ignored for clarity.</p>
+<p class="text-xs text-gray-400">Notional 100 · 2,000 paths · LGD 60% · discount rate 3% · 5-day margin period of risk ignored for clarity.</p>
 </div>
 <div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
@@ -27,7 +27,7 @@ const sliders=[
 <div class="card p-4"><p class="text-xs text-gray-400">Default prob. over tenor</p><p id="k-pd" class="kpi text-2xl font-bold text-amber-300 font-mono">–</p><p id="d-pd" class="text-[11px] font-mono h-4"></p></div>
 </div>
 <div class="card p-4"><canvas id="chart" class="w-full" style="height:380px"></canvas>
-<div class="flex gap-5 text-xs text-gray-400 mt-2 px-2"><span><b class="text-gray-500">━</b> sample MtM paths</span><span><b class="text-sky-400">━</b> EE</span><span><b class="text-violet-400">━</b> PFE 95%</span><span><b class="text-amber-300">┅</b> CSA threshold H</span><span><b class="text-rose-400">░</b> default-weighted EE (drives CVA)</span></div></div>
+<div class="flex gap-5 text-xs text-gray-400 mt-2 px-2"><span><b class="text-gray-400">━</b> sample MtM paths</span><span><b class="text-sky-400">━</b> EE</span><span><b class="text-violet-400">━</b> PFE 95%</span><span><b class="text-amber-300">┅</b> CSA threshold H</span><span><b class="text-rose-400">░</b> default-weighted EE (drives CVA)</span></div></div>
 </div></div>
 <div class="card p-6 mt-8 text-sm text-gray-400 leading-relaxed">
 <h2 class="text-gray-200 font-semibold mb-2">Model</h2>
